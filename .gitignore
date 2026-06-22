@@ -1,0 +1,11 @@
+# Environments
+venv/
+env/
+__pycache__/
+
+# Private keys
+.env
+
+# Local Database
+db/
+chroma_db/
